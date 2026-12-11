@@ -126,5 +126,8 @@ Everything past that point — establishing the connection, moving the terminal 
 
 The installer scripts in this repository are released under the [Apache License 2.0](./LICENSE). The RunSnack agent binary and its Docker image remain closed-source and are distributed separately via Docker Hub.
 
-<p align="center">Made with ❤️ for the Local AI Community by PacifAIst</p>
+---
 
+<p align="center">Made with ❤️ for the Local AI Community by PacifAIst </br> <a href="https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/">
+  <img src="images/button.png" alt="Donate" height="84">
+</a> </p>
